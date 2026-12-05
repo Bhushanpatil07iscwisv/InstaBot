@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Insta Bot</string>
+    <string name="app_tagline">Mindful Instagram use, intentional habits, and honest focus</string>
+    <string name="accessibility_service_label">Insta Bot Reels Detector</string>
+    <string name="accessibility_service_description">Insta Bot uses accessibility events strictly to detect when Instagram Reels is active, count reel transitions locally, and display your chosen limit friction. We never collect passwords, private messages, captions, screenshots, or personal data.</string>
+    
+    <!-- Navigation & Titles -->
+    <string name="title_today">Today</string>
+    <string name="title_goals">Daily Goals</string>
+    <string name="title_focus">Focus Tools</string>
+    <string name="title_insights">Weekly Insights</string>
+    <string name="title_wallet">Wallet</string>
+    <string name="title_subscription">Subscription</string>
+    <string name="title_diagnostics">Diagnostics</string>
+    <string name="title_settings">Settings</string>
+    
+    <!-- Floating Assistant & Status -->
+    <string name="floating_tracking_active">Tracking Active</string>
+    <string name="floating_tracking_unavailable">Tracking Unavailable</string>
+    <string name="floating_take_break">Take a Break</string>
+    <string name="floating_warning_80">Approaching daily limit (80%)</string>
+    <string name="floating_warning_90">Almost at daily limit (90%)</string>
+    <string name="floating_limit_reached">Daily limit reached</string>
+    
+    <!-- Counting & Intervention -->
+    <string name="reels_count_format">%1$d / %2$d reels</string>
+    <string name="zero_reel_goal_label">Zero-Reel Mode (Quit Reels)</string>
+    <string name="zero_reel_goal_desc">Immediate mindful intervention whenever the Reels viewer opens. Maximum reward of 10 coins.</string>
+    <string name="intervention_title">Mindful Pause</string>
+    <string name="intervention_message">You have reached your daily limit of %1$d reels. Choose intention over endless scroll.</string>
+    <string name="intervention_override_button">Override Limit for Today</string>
+    <string name="intervention_close_ig">Exit Instagram</string>
+    <string name="override_warning">Using an override allows you to continue browsing today, but forfeits all coin reward eligibility for today (%1$s).</string>
+    <string name="override_confirm_countdown">Confirm Override (%1$d s)</string>
+    
+    <!-- Rewards & Disclaimer -->
+    <string name="reward_disclaimer">Coins are a small loyalty reward, not income or an investment. 1,000 coins = ₹10 (1 paise per coin). Max 300 coins (₹3) per 30 successful days.</string>
+    <string name="time_saved_format">Estimated %1$d mins saved today (based on 30s average per reel)</string>
+    <string name="wallet_balance_format">%1$d Coins (₹%2$.2f)</string>
+    <string name="wallet_min_redemption">Minimum redemption: 1,000 coins (₹10, requires minimum 100 successful days)</string>
+
+    <!-- Permissions -->
+    <string name="perm_usage_title">Usage Access</string>
+    <string name="perm_usage_desc">Allows Insta Bot to check when Instagram is open. Decline if you prefer manual tracking.</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Allows Insta Bot to distinguish Reels from messages and feed, and count reel views locally.</string>
+    <string name="perm_overlay_title">Floating Assistant</string>
+    <string name="perm_overlay_desc">Displays the compact Dynamic Island-style pill counter over Instagram.</string>
+    <string name="perm_grant">Enable Permission</string>
+    <string name="perm_decline">Not Now</string>
+</resources>

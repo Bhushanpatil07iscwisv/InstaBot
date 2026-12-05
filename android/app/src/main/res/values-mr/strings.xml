@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">इन्स्टा बॉट</string>
+    <string name="app_tagline">सजग इन्स्टाग्राम वापर, सचेत सवयी आणि लक्ष केंद्रित ठेवणे</string>
+    <string name="accessibility_service_label">इन्स्टा बॉट रील्स डिटेक्टर</string>
+    <string name="accessibility_service_description">इन्स्टा बॉट अ‍ॅक्सेसिबिलिटी इव्हेंट्सचा वापर फक्त इन्स्टाग्राम रील्स केव्हा चालू आहेत हे ओळखण्यासाठी, रील्सची मोजणी स्थानिक पातळीवर करण्यासाठी आणि मर्यादा संपल्यावर हळुवार स्मरणपत्र दाखवण्यासाठी करते. आम्ही कधीही पासवर्ड, खाजगी संदेश किंवा कॅप्शन गोळा करत नाही.</string>
+    
+    <string name="title_today">आज</string>
+    <string name="title_goals">दैनंदिन उद्दिष्टे</string>
+    <string name="title_focus">फोकस टूल्स</string>
+    <string name="title_insights">साप्ताहिक विश्लेषण</string>
+    <string name="title_wallet">वॉलेट</string>
+    <string name="title_subscription">सदस्यता</string>
+    <string name="title_diagnostics">निदान</string>
+    <string name="title_settings">सेटिंग्ज</string>
+    
+    <string name="floating_tracking_active">ट्रॅकिंग सुरू आहे</string>
+    <string name="floating_tracking_unavailable">ट्रॅकिंग अनुपलब्ध</string>
+    <string name="floating_take_break">विश्रांती घ्या</string>
+    <string name="floating_warning_80">मर्यादेच्या जवळ (८०%)</string>
+    <string name="floating_warning_90">मर्यादा संपत आली आहे (९०%)</string>
+    <string name="floating_limit_reached">दैनंदिन मर्यादा संपली</string>
+    
+    <string name="reels_count_format">%1$d / %2$d रील्स</string>
+    <string name="zero_reel_goal_label">शून्य-रील मोड (रील्स बंद करा)</string>
+    <string name="zero_reel_goal_desc">रील्स दर्शक उघडताच त्वरित हस्तक्षेप. कमाल १० नाणी पुरस्कार.</string>
+    <string name="intervention_title">सजग थांबा</string>
+    <string name="intervention_message">आपण आजची %1$d रील्सची मर्यादा गाठली आहे. अमर्याद स्क्रोलिंग ऐवजी हेतूपूर्ण वापरा.</string>
+    <string name="intervention_override_button">आजसाठी मर्यादा ओलांडा</string>
+    <string name="intervention_close_ig">इन्स्टाग्राम बंद करा</string>
+    <string name="override_warning">मर्यादा ओलांडल्यास आज पुढील वापर करता येईल, पण आजचे (%1$s) नाणी बक्षीस रद्द होईल.</string>
+    <string name="override_confirm_countdown">निश्चित करा (%1$d सेकंद)</string>
+    
+    <string name="reward_disclaimer">नाणी हा एक लहान लॉयल्टी पुरस्कार आहे, उत्पन्न किंवा गुंतवणूक नाही. १,००० नाणी = ₹१० (१ नाणे = १ पैसा). ३० यशस्वी दिवसांत कमाल ३०० नाणी (₹३).</string>
+    <string name="time_saved_format">आज अंदाजे %1$d मिनिटे वाचवली (सरासरी ३० सेकंद प्रति रील)</string>
+    <string name="wallet_balance_format">%1$d नाणी (₹%2$.2f)</string>
+    <string name="wallet_min_redemption">किमान रिडेम्पशन: १,००० नाणी (₹१०, किमान १०० यशस्वी दिवस आवश्यक)</string>
+
+    <string name="perm_usage_title">वापर परवानगी (Usage Access)</string>
+    <string name="perm_usage_desc">इन्स्टाग्राम केव्हा सुरू आहे हे तपासण्याची परवानगी देते.</string>
+    <string name="perm_accessibility_title">अ‍ॅक्सेसिबिलिटी सेवा</string>
+    <string name="perm_accessibility_desc">मेसेज व फीडपासून रील्स वेगळे ओळखण्यासाठी आणि मोजण्यासाठी आवश्यक.</string>
+    <string name="perm_overlay_title">फ्लोटिंग असिस्टंट</string>
+    <string name="perm_overlay_desc">इन्स्टाग्रामवर लहान पिल काउंटर दाखवण्यासाठी आवश्यक.</string>
+    <string name="perm_grant">परवानगी द्या</string>
+    <string name="perm_decline">आता नाही</string>
+</resources>

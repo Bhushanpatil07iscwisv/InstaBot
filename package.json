@@ -1,0 +1,11 @@
+{
+  "name": "instabot-project",
+  "private": true,
+  "scripts": {
+    "setup": "npm ci --prefix backend && npm ci --prefix admin-dashboard",
+    "dev": "npm run dev --prefix backend",
+    "admin": "npm run dev --prefix admin-dashboard",
+    "test": "npm test --prefix backend",
+    "build": "npm run build --prefix backend && npm run build --prefix admin-dashboard"
+  }
+}

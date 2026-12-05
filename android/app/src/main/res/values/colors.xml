@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette: Charcoal, Soft Cream, Mint, Restrained Lavender -->
+    <color name="charcoal_dark">#121316</color>
+    <color name="charcoal_surface">#1E2024</color>
+    <color name="charcoal_card">#272A30</color>
+    <color name="charcoal_border">#373A40</color>
+    
+    <color name="cream_bg">#F8F9FA</color>
+    <color name="cream_surface">#FFFFFF</color>
+    <color name="cream_card">#F1F3F5</color>
+    <color name="cream_border">#E2E8F0</color>
+    
+    <color name="mint_primary">#10B981</color>
+    <color name="mint_light">#34D399</color>
+    <color name="mint_dark">#059669</color>
+    <color name="mint_soft">#E6FBF5</color>
+    
+    <color name="lavender_accent">#8B5CF6</color>
+    <color name="lavender_light">#A78BFA</color>
+    <color name="lavender_dark">#6D28D9</color>
+    <color name="lavender_soft">#F3F0FF</color>
+
+    <color name="warning_amber">#F59E0B</color>
+    <color name="danger_rose">#EF4444</color>
+    <color name="text_secondary">#9CA3AF</color>
+</resources>

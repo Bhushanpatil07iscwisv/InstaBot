@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">इंस्टा बॉट</string>
+    <string name="app_tagline">सचेत इंस्टाग्राम उपयोग, इरादतन आदतें और संतुलित ध्यान</string>
+    <string name="accessibility_service_label">इंस्टा बॉट रील्स डिटेक्टर</string>
+    <string name="accessibility_service_description">इंस्टा बॉट एक्सेसिबिलिटी इवेंट्स का उपयोग केवल इंस्टाग्राम रील्स को पहचानने, रील्स व्यूज को स्थानीय रूप से गिनने और सीमा समाप्त होने पर एक सौम्य रुकावट दिखाने के लिए करता है। हम कभी भी पासवर्ड, निजी संदेश या स्क्रीनशॉट एकत्र नहीं करते हैं।</string>
+    
+    <string name="title_today">आज</string>
+    <string name="title_goals">दैनिक लक्ष्य</string>
+    <string name="title_focus">फोकस टूल्स</string>
+    <string name="title_insights">साप्ताहिक विश्लेषण</string>
+    <string name="title_wallet">वॉलेट</string>
+    <string name="title_subscription">सदस्यता</string>
+    <string name="title_diagnostics">डायग्नोस्टिक्स</string>
+    <string name="title_settings">सेटिंग्स</string>
+    
+    <string name="floating_tracking_active">ट्रैकिंग सक्रिय</string>
+    <string name="floating_tracking_unavailable">ट्रैकिंग अनुपलब्ध</string>
+    <string name="floating_take_break">ब्रेक लें</string>
+    <string name="floating_warning_80">दैनिक सीमा के करीब (80%)</string>
+    <string name="floating_warning_90">लगभग दैनिक सीमा समाप्त (90%)</string>
+    <string name="floating_limit_reached">दैनिक सीमा समाप्त</string>
+    
+    <string name="reels_count_format">%1$d / %2$d रील्स</string>
+    <string name="zero_reel_goal_label">ज़ीरो-रील मोड (रील्स बंद करें)</string>
+    <string name="zero_reel_goal_desc">रील्स व्यूअर खुलते ही तुरंत हस्तक्षेप। अधिकतम 10 सिक्के इनाम।</string>
+    <string name="intervention_title">सचेत ठहराव</string>
+    <string name="intervention_message">आप आज की %1$d रील्स की सीमा तक पहुँच चुके हैं। अंतहीन स्क्रॉल के बजाय उद्देश्यपूर्ण उपयोग चुनें।</string>
+    <string name="intervention_override_button">आज के लिए सीमा ओवरराइड करें</string>
+    <string name="intervention_close_ig">इंस्टाग्राम बंद करें</string>
+    <string name="override_warning">सीमा ओवरराइड करने से आज ब्राउज़ कर सकते हैं, लेकिन आज (%1$s) का सिक्का इनाम समाप्त हो जाएगा।</string>
+    <string name="override_confirm_countdown">ओवरराइड की पुष्टि करें (%1$d सेकंड)</string>
+    
+    <string name="reward_disclaimer">सिक्के एक छोटा लॉयल्टी रिवॉर्ड हैं, आय या निवेश नहीं। 1,000 सिक्के = ₹10 (1 सिक्का = 1 पैसा)। 30 सफल दिनों में अधिकतम 300 सिक्के (₹3)।</string>
+    <string name="time_saved_format">आज अनुमानित %1$d मिनट बचाए (प्रति रील 30 सेकंड का औसत)</string>
+    <string name="wallet_balance_format">%1$d सिक्के (₹%2$.2f)</string>
+    <string name="wallet_min_redemption">न्यूनतम निकासी: 1,000 सिक्के (₹10, कम से कम 100 सफल दिन आवश्यक)</string>
+
+    <string name="perm_usage_title">उपयोग एक्सेस (Usage Access)</string>
+    <string name="perm_usage_desc">इंस्टा बॉट को यह देखने की अनुमति देता है कि इंस्टाग्राम कब खुला है।</string>
+    <string name="perm_accessibility_title">एक्सेसिबिलिटी सेवा</string>
+    <string name="perm_accessibility_desc">संदेशों और फ़ीड से रील्स को अलग करने और उन्हें स्थानीय रूप से गिनने के लिए आवश्यक।</string>
+    <string name="perm_overlay_title">फ्लोटिंग असिस्टेंट</string>
+    <string name="perm_overlay_desc">इंस्टाग्राम पर कॉम्पैक्ट पिल काउंटर प्रदर्शित करने के लिए आवश्यक।</string>
+    <string name="perm_grant">अनुमति दें</string>
+    <string name="perm_decline">अभी नहीं</string>
+</resources>
