@@ -99,7 +99,7 @@ fun PermissionScreen(
                 )
                 Spacer(modifier = Modifier.width(12.dp))
                 Text(
-                    text = "We never request camera, microphone, contacts, or location. No captions, messages, or raw trees are uploaded.",
+                    text = "Accessibility access can expose text visible inside Instagram. Insta Bot inspects limited visible labels/text locally to detect Reel changes, stores only a one-way fingerprint, and does not upload raw screen text, screenshots, passwords, or messages. Camera, microphone, contacts, and location are not requested.",
                     fontSize = 12.sp,
                     color = TextLight,
                     lineHeight = 16.sp
@@ -112,7 +112,7 @@ fun PermissionScreen(
         // 1. Accessibility Service Card
         PermissionItemCard(
             title = "1. Reels Detector (Accessibility)",
-            description = "Narrowly analyzes visible Instagram nodes to distinguish Reels from messages/feed and count reel transitions. Note: This app is a digital wellbeing tool, not a disability support service.",
+            description = "Reads visible Instagram accessibility labels and selected text only while Instagram is in the foreground to distinguish Reels and count transitions. A short one-way fingerprint is stored on this device; raw screen text, screenshots, passwords, and messages are not uploaded. This is a digital wellbeing tool, not a disability support service.",
             isGranted = hasAccessibility,
             onGrant = {
                 val intent = Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
