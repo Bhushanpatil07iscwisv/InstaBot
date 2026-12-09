@@ -3,7 +3,7 @@
     <string name="app_name">Insta Bot</string>
     <string name="app_tagline">Mindful Instagram use, intentional habits, and honest focus</string>
     <string name="accessibility_service_label">Insta Bot Reels Detector</string>
-    <string name="accessibility_service_description">Insta Bot uses accessibility events strictly to detect when Instagram Reels is active, count reel transitions locally, and display your chosen limit friction. We never collect passwords, private messages, captions, screenshots, or personal data.</string>
+    <string name="accessibility_service_description">Insta Bot uses accessibility events only while Instagram is in the foreground to identify the Reels viewer and count reel transitions. It may inspect visible Instagram labels and selected text locally to create a one-way fingerprint. Raw screen text, screenshots, passwords, and messages are not uploaded. This digital wellbeing feature is not an accessibility aid for users with disabilities.</string>
     
     <!-- Navigation & Titles -->
     <string name="title_today">Today</string>
