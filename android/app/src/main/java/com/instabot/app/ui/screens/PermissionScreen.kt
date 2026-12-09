@@ -38,6 +38,7 @@ fun PermissionScreen(
     var hasUsageAccess by remember { mutableStateOf(false) }
     var hasAccessibility by remember { mutableStateOf(false) }
     var hasOverlay by remember { mutableStateOf(Settings.canDrawOverlays(context)) }
+    var showAccessibilityDisclosure by remember { mutableStateOf(false) }
 
     val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner, context) {
@@ -114,10 +115,7 @@ fun PermissionScreen(
             title = "1. Reels Detector (Accessibility)",
             description = "Reads visible Instagram accessibility labels and selected text only while Instagram is in the foreground to distinguish Reels and count transitions. A short one-way fingerprint is stored on this device; raw screen text, screenshots, passwords, and messages are not uploaded. This is a digital wellbeing tool, not a disability support service.",
             isGranted = hasAccessibility,
-            onGrant = {
-                val intent = Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
-                context.startActivity(intent)
-            },
+            onGrant = { showAccessibilityDisclosure = true },
             onDecline = {
                 // User may decline and use manual / time limit mode
             }
@@ -172,6 +170,33 @@ fun PermissionScreen(
             )
         }
     }
+    if (showAccessibilityDisclosure) {
+        AlertDialog(
+            onDismissRequest = { showAccessibilityDisclosure = false },
+            title = { Text("How Insta Bot uses Accessibility") },
+            text = {
+                Text(
+                    "If you enable this service, Insta Bot can read visible accessibility labels and selected text in Instagram while Instagram is on screen. It uses this only to identify the Reels viewer and count Reel transitions. A short one-way fingerprint is stored locally. Raw screen text, screenshots, passwords and messages are not uploaded. The service does not control Instagram or perform actions for you. You can decline, or turn the service off later in Android Accessibility settings."
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    context.getSharedPreferences("instabot_privacy", Context.MODE_PRIVATE)
+                        .edit().putBoolean("accessibility_disclosure_accepted", true).apply()
+                    showAccessibilityDisclosure = false
+                    context.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS))
+                }) {
+                    Text("I agree, continue")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showAccessibilityDisclosure = false }) {
+                    Text("Not now")
+                }
+            }
+        )
+    }
+
 }
 
 @Composable
