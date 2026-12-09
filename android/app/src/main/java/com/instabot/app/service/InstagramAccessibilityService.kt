@@ -21,6 +21,16 @@ class InstagramAccessibilityService : AccessibilityService() {
 
     override fun onServiceConnected() {
         super.onServiceConnected()
+
+        // Do not inspect any accessibility content unless the user first accepted
+        // the dedicated in-app disclosure from PermissionScreen.
+        val disclosureAccepted = getSharedPreferences("instabot_privacy", MODE_PRIVATE)
+            .getBoolean("accessibility_disclosure_accepted", false)
+        if (!disclosureAccepted) {
+            disableSelf()
+            return
+        }
+
         repository = ReelsTrackerRepository.getInstance(applicationContext)
         connected = true
         repository.trackerConnected.value = true
